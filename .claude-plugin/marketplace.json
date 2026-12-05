@@ -1,0 +1,15 @@
+{
+  "name": "thesis-memory",
+  "description": "論文長期協作的記憶系統",
+  "owner": {
+    "name": "HoChengYun",
+    "url": "https://github.com/HoChengYun"
+  },
+  "plugins": [
+    {
+      "name": "thesis",
+      "source": "./",
+      "description": "建立論文記憶架構、整理舊專案、session 交接、派工與合併。"
+    }
+  ]
+}
