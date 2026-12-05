@@ -24,6 +24,14 @@ claude plugin install thesis@thesis-memory
 
 第二行會打開 plugin 的詳細資訊，選擇安裝範圍（建議選「Install for you」）後就會安裝。
 
+### 用 Claude 桌面版或 claude.ai 安裝
+
+1. 打開 **Customize（自訂）> Plugins（外掛程式）**。
+2. 選 **Add > Add marketplace**，輸入 `HoChengYun/thesis-memory`。
+3. 在列表中找到 Thesis Memory，按 **Add**。
+
+這樣會存到你的帳號，Claude Code 下次啟動時也會自動同步。想自動收到新版本，可以在這個 marketplace 開啟 **Sync automatically**。
+
 裝好後輸入 `/thesis`，看到 `/thesis:init` 等指令就代表可以用了。
 
 ### 更新
