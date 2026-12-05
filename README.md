@@ -13,11 +13,16 @@ claude plugin marketplace add HoChengYun/thesis-memory
 claude plugin install thesis@thesis-memory
 ```
 
-或在 Claude Code 的 session 裡一次完成：
+在終端機裝好後，同一台電腦上的 Claude Code 桌面版和 VS Code 也會一起生效。
+
+或在 Claude Code 的 session 裡依序輸入：
 
 ```
-/plugin install thesis --marketplace HoChengYun/thesis-memory
+/plugin marketplace add HoChengYun/thesis-memory
+/plugin install thesis@thesis-memory
 ```
+
+第二行會打開 plugin 的詳細資訊，選擇安裝範圍（建議選「Install for you」）後就會安裝。
 
 裝好後輸入 `/thesis`，看到 `/thesis:init` 等指令就代表可以用了。
 
