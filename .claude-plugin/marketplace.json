@@ -9,7 +9,7 @@
     {
       "name": "thesis",
       "source": "./",
-      "description": "建立論文記憶架構、整理舊專案、session 交接、派工與合併。"
+      "description": "建立論文記憶架構、整理進行中的專案、每次 session 交接進度。"
     }
   ]
 }

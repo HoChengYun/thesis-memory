@@ -20,12 +20,14 @@
     ├── methods/               研究設計、工具、分析流程
     ├── drafts/                各章草稿
     ├── sessions/              交接文件 YYYY-MM-DD-HHMM.md
-    ├── tasks/                 分派給其他 session 的子任務
-    │   └── YYYYMMDD-名稱/
-    │       ├── brief.md       派工單（主 session 寫）
-    │       └── result.md      回報單（子任務 session 寫）
     └── _archive/              被取代的舊檔備份
 ```
+
+## 建立架構時要建立的東西
+
+- 檔案：CLAUDE.md、thesis/01_research_core.md 到 06_style_guide.md、thesis/literature/_synthesis.md，各依 templates.md 的範本。
+- 空資料夾：thesis/methods/、drafts/、sessions/、_archive/。每個空資料夾放一個空的 `.gitkeep`，git 才會保留資料夾。
+- templates.md 裡的「文獻筆記」和「交接文件」只是格式，不在建立架構時產生。有文獻時才建立筆記，檔名換成實際內容（例如 `Chen2023_burnout.md`）；交接文件在交接時才建立。不要建立名為「作者年份_關鍵字.md」或「YYYY-MM-DD-HHMM.md」的檔案。
 
 ## 記憶分工：每種資訊只放一個地方
 
@@ -36,18 +38,7 @@
 | thesis/02_progress.md | 現在做到哪、下次第一步 | 每次交接整份覆寫 |
 | thesis/03_decisions.md、04_advisor_feedback.md | 決定與理由、指導教授意見 | 只往下追加 |
 | thesis/sessions/ | 每次 session 的交接文件 | 每次新增一檔 |
-| thesis/tasks/ | 子任務的派工單與回報單 | 每個子任務一個資料夾 |
 | thesis/ 其他檔案 | 研究內容 | 依需要更新 |
-
-## 平行工作：主 session 與子任務 session
-
-- **主 session**：使用者平常工作的 session。只有主 session 能寫共用檔案。
-- **子任務 session**：依照 thesis/tasks/ 底下某份派工單（brief.md）工作的 session，由 /thesis:dispatch 產生的開工指令啟動。
-- **共用檔案**：CLAUDE.md、thesis/01–06 各檔、thesis/literature/_synthesis.md。
-- 子任務 session 只能寫自己的任務資料夾，以及派工單「可以寫入的位置」列出的地方；不寫決策紀錄，有需要決定的事寫成回報單裡的「建議的決策」；不執行 /thesis:handoff，完成時改寫 result.md。
-- 子任務成果由主 session 用 /thesis:merge 收回，建議的決策經使用者逐條確認後才寫進 03_decisions.md。
-- 02_progress.md 的「外包中的工作」記錄所有尚未合併的子任務，讓交接到下一個 session 時不會遺漏。
-- 專案是 git repo 時，背景 session 和 /fork 出去的副本可能在自己的 git worktree 裡改檔案，成果要合併分支才會回到主資料夾；/thesis:merge 會處理這種情況。
 
 ## CLAUDE.md 的匯入規則
 
@@ -61,3 +52,4 @@
 - 不可以編造內容或文獻。不知道的寫「TODO：」，無法確認的引用標「待查證」。
 - 研究參與者的可識別個資一律用代號；API key、密碼等敏感資訊不寫進任何檔案。
 - 研究內容、進度、決策不寫進 auto memory。
+- 需要日期或時間（檔名、進度更新時間、決策日期）時，先用指令取得本機時間，不要猜：macOS／Linux 用 `date "+%Y-%m-%d %H:%M"`，Windows PowerShell 用 `Get-Date -Format "yyyy-MM-dd HH:mm"`。

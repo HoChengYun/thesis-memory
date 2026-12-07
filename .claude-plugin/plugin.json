@@ -1,8 +1,8 @@
 {
   "name": "thesis",
   "displayName": "Thesis Memory",
-  "version": "0.2.0",
-  "description": "論文長期協作的記憶系統：建立記憶架構、把進行中的專案整理進架構、每次 session 交接進度，以及把工作派給其他 session 平行處理後再合併回來。",
+  "version": "0.3.0",
+  "description": "論文長期協作的記憶系統：在新專案建立記憶架構、把進行中的專案整理進架構，以及每次 session 結束時交接進度。",
   "author": {
     "name": "HoChengYun",
     "url": "https://github.com/HoChengYun"
@@ -10,5 +10,5 @@
   "homepage": "https://github.com/HoChengYun/thesis-memory",
   "repository": "https://github.com/HoChengYun/thesis-memory",
   "license": "MIT",
-  "keywords": ["thesis", "research", "memory", "handoff", "parallel"]
+  "keywords": ["thesis", "research", "memory", "handoff"]
 }
