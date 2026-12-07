@@ -45,13 +45,13 @@ disable-model-invocation: true
 沒有答案的欄位寫「TODO：」，不要自己補內容。
 
 另外：
-- 03_decisions.md 依範本格式寫入第一條：日期用指令取得；決定是「採用 thesis 記憶架構」；理由是論文為長期協作，需要跨 session 延續；放棄的選項寫「無」；來源寫 /thesis:init。
+- 03_decisions.md 依範本格式寫入第一條：決定是「採用 thesis 記憶架構」；理由是論文為長期協作，需要跨 session 延續；放棄的選項寫「無」；來源寫 /thesis:init。
 - 使用者提供的文獻：每篇在 thesis/literature/ 建一份筆記，「查證狀態」先填「待查證」。
 - 使用者提供的學校規定或計畫書：複製到 thesis/ 底下（規定放在 06_style_guide.md 旁，計畫書放 drafts/），並把重點摘進對應檔案。
 
 ## 步驟 3：寫第一份進度與交接
 - 02_progress.md：「目前狀態」寫剛完成初始化與目前階段；「下次第一步」依目前階段給一個具體可動手的建議；「最新交接」指向下一項的檔案。
-- thesis/sessions/YYYY-MM-DD-HHMM-init.md：依交接文件範本，記錄初始化建立了什麼、哪些 TODO 待補。時間用指令取得。
+- thesis/sessions/YYYY-MM-DD-HHMM-init.md：依交接文件範本，記錄初始化建立了什麼、哪些 TODO 待補。
 
 ## 步驟 4：檢查
 - CLAUDE.md 中的 @thesis/02_progress.md 是一般文字，不在 code block 或反引號裡。

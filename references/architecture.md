@@ -52,4 +52,3 @@
 - 不可以編造內容或文獻。不知道的寫「TODO：」，無法確認的引用標「待查證」。
 - 研究參與者的可識別個資一律用代號；API key、密碼等敏感資訊不寫進任何檔案。
 - 研究內容、進度、決策不寫進 auto memory。
-- 需要日期或時間（檔名、進度更新時間、決策日期）時，先用指令取得本機時間，不要猜：macOS／Linux 用 `date "+%Y-%m-%d %H:%M"`，Windows PowerShell 用 `Get-Date -Format "yyyy-MM-dd HH:mm"`。

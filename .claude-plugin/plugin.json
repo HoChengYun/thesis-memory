@@ -1,7 +1,7 @@
 {
   "name": "thesis",
   "displayName": "Thesis Memory",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "論文長期協作的記憶系統：在新專案建立記憶架構、把進行中的專案整理進架構，以及每次 session 結束時交接進度。",
   "author": {
     "name": "HoChengYun",

@@ -61,7 +61,7 @@ disable-model-invocation: true
 
 ## 第二階段：搬遷（使用者確認後才開始）
 1. 專案是 git repo 且有未提交的變更 → 先問使用者要不要 commit，作為重整前的存檔點。
-2. 備份：把會被改寫、取代或移動的檔案，複製到 thesis/_archive/YYYY-MM-DD/，保留原本的相對路徑。日期用指令取得。
+2. 備份：把會被改寫、取代或移動的檔案，複製到 thesis/_archive/YYYY-MM-DD/，保留原本的相對路徑。
 3. 依 architecture.md 的「建立架構時要建立的東西」建立檔案和資料夾，內容依 templates.md。
 4. 依確認過的對照表搬入內容。使用者和指導教授的原話保留原文；摘要時註明出處檔案。
 5. 依範本改寫 CLAUDE.md。舊 CLAUDE.md 裡仍然適用的協作規則，併入「協作規則」段落。
