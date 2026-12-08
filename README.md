@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Thesis Memory：Claude Code plugin" width="480">
+</p>
+
 # Thesis Memory：論文長期協作的記憶系統
 
 讓 Claude 在每個 session 之間記得你的論文進度、做過的決定和指導教授的意見。專為 [Claude Code](https://code.claude.com) 設計。
